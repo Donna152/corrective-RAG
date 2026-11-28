@@ -20,7 +20,7 @@ Everything runs locally: the LLM is served by **Ollama** (`qwen2.5:7b` by defaul
 
 ## Architecture
 
-![System architecture](Images/diagram/architecture.png)
+![System architecture](Images\diagrams\architecture.png)
 
 | Component | File | Role |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ Everything runs locally: the LLM is served by **Ollama** (`qwen2.5:7b` by defaul
 
 ## The self-corrective graph
 
-![LangGraph flow](Images/diagram/graph-flow.png)
+![LangGraph flow](Images\diagrams\graph-flow.png)
 
 1. **retrieve** fetches the top-k chunks from FAISS. For metadata questions (authors, title...) it also adds the first pages of the document.
 2. **grade_documents** asks the LLM which chunks actually answer the question.

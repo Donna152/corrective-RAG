@@ -5,5 +5,5 @@ static/uploads/
 data/
 faiss_index/
 .pytest_cache/
-test2.pyc
+test2.py
 test1.ipynb
