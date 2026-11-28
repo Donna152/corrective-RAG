@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+static/uploads/
+data/
+faiss_index/
+.pytest_cache/
+test2.pyc
+test1.ipynb
